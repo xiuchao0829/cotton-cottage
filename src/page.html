@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#9bc9fb">
+<title>云绒小筑 · Cotton Cottage</title>
+<link rel="icon" href="{{favicon}}">
+<style>{{css}}</style>
+<!-- {{credits}} -->
+</head>
+<body>
+<main>
+  <canvas id="world" aria-label="云绒小筑三维场景，可拖动环视，点击门、灯、花丛、钢琴与瀑布"></canvas>
+  <div id="veil"></div>
+  <div id="loading" role="status">{{rainbow-cloud:duotone}}<span>正在铺开云海…</span></div>
+  <div class="hud">
+    <header>
+      <div class="title">
+        <h1>云绒小筑</h1>
+        <div lang="en"><i></i>Cotton Cottage<i></i></div>
+        <b>{{sparkle:fill}}</b><b>{{sparkle:fill}}</b>
+      </div>
+      <div class="tools" role="group" aria-label="场景设置">
+        <button class="glass" id="day" aria-pressed="false" aria-label="切换夜景">{{moon-stars:duotone}}{{sun:duotone}}</button>
+        <button class="glass" id="sound" aria-pressed="false" aria-label="开启音乐">{{speaker-slash:duotone}}{{speaker-high:duotone}}</button>
+        <button class="glass" id="photo" aria-label="保存无界面照片">{{camera:duotone}}</button>
+        <button class="glass" id="help" aria-label="操作指南">{{question}}</button>
+        <button class="glass" id="full" aria-label="进入全屏" aria-pressed="false">{{arrows-out}}{{arrows-in}}</button>
+      </div>
+    </header>
+    <footer>
+      <div class="note" id="hint">{{mouse-simple}}<span>拖动旋转&nbsp;&nbsp; · &nbsp;&nbsp;滚轮缩放</span></div>
+      <nav class="glass" aria-label="切换地点">
+        <button data-place="home" aria-pressed="true">{{cloud:duotone}}全景</button>
+        <button data-place="garden">{{flower:duotone}}花园</button>
+        <button data-place="house">{{house-line:duotone}}小屋</button>
+        <button data-place="balcony">{{binoculars:duotone}}露台</button>
+        <button data-place="river">{{rainbow:duotone}}虹瀑</button>
+        <button data-place="stairs">{{stairs:duotone}}云梯</button>
+      </nav>
+      <button id="walk" class="glass">{{person-simple-walk}}<span>自由漫游</span></button>
+    </footer>
+    <div id="joystick" role="group" aria-label="方向摇杆"><div></div></div>
+    <button id="act" class="glass" hidden>{{sparkle:duotone}}<span></span></button>
+    <div id="tip" class="glass" hidden></div>
+    <div id="toast" role="status"></div>
+  </div>
+</main>
+<dialog id="instructions">
+  <form method="dialog"><button aria-label="关闭指南">{{x}}</button></form>
+  <h2>漫游指南</h2>
+  <div class="chapter">{{planet:duotone}}<div><h3>环看云岛</h3><p>拖动旋转，滚轮或双指缩放。点下方地点切换视角，在全景里点花丛或瀑布也会有回应。</p></div></div>
+  <div class="chapter">{{footprints:duotone}}<div><h3>自由漫游</h3><p>用 WASD、方向键或左下摇杆移动，拖动画面转头，也可以点地面前进。点云梯自动登岛，途中可暂停。</p></div></div>
+  <div class="chapter">{{piano-keys:duotone}}<div><h3>走进小屋</h3><p>靠近时门会自动打开，也能点门和灯切换开关。到右边的琴房，点琴键弹单音，点琴身听完整曲子。</p></div></div>
+  <div class="chapter">{{camera:duotone}}<div><h3>留个纪念</h3><p>相机可以保存没有按钮的画面。按 H 隐藏或恢复界面，按 Esc 返回全景。</p></div></div>
+  <form method="dialog"><button class="ok">继续探索</button></form>
+</dialog>
+<script>{{js}}</script>
+</body>
+</html>
